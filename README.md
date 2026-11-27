@@ -4,7 +4,7 @@
 [![LSPosed](https://img.shields.io/badge/LSPosed-API%20102-6f42c1)](https://modules.lsposed.org/module/io.github.xiangfa_test.qmhelper)
 [![License](https://img.shields.io/badge/license-GPL--3.0-8957e5)](https://github.com/xiangfa-test/QMHelper/blob/master/LICENSE)
 
-适配 QQ 音乐 Android 的 Xposed 模块，提供页面净化、签到和配置备份。
+适配 QQ 音乐 Android 的 Xposed 模块，提供页面净化、签到
 
 - 源码：[xiangfa-test/QMHelper](https://github.com/xiangfa-test/QMHelper)
 - 问题反馈：[GitHub Issues](https://github.com/xiangfa-test/QMHelper/issues)
